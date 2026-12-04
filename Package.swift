@@ -23,6 +23,7 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/binary", branch: "main", traits: ["Base"]),
         .package(url: "https://github.com/rule-codes/byte", branch: "main"),
         .package(url: "https://github.com/rule-codes/ecma-427", branch: "main"),
+        .package(url: "https://github.com/rule-codes/version", branch: "main", traits: ["Parser"]),
     ],
     targets: [
         .target(
@@ -41,6 +42,7 @@ let package = Package(
                 .product(name: "Binary", package: "binary"),
                 .product(name: "Byte", package: "byte"),
                 .product(name: "ECMA 427", package: "ecma-427"),
+                .product(name: "Version", package: "version"),
             ]
         ),
         .testTarget(

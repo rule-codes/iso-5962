@@ -52,7 +52,7 @@ extension `ISO.5962.Document Tests`.Test.Integration {
         #expect(document.name == "SPDX-Tools-v2.0")
         #expect(document.namespace.value == "http://spdx.org/spdxdocs/spdx-example-444504E0-4F89-41D3-9A0C-0305E82C3301")
         #expect(document.creationInfo.created == created)
-        #expect(document.creationInfo.licenseListVersion == "3.9")
+        #expect(document.creationInfo.licenseListVersion.map(String.init(describing:)) == "3.9")
         #expect(
             document.creationInfo.creators == [
                 .tool("LicenseFind-1.0"), .organization("ExampleCodeInspect ()"), .person("Jane Doe ()"),
