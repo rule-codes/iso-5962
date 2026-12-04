@@ -90,6 +90,7 @@ extension ISO.`5962`.Package {
         case .analyzed(let code):
             filesAnalyzed = .bool(true)
             verification = code?.json
+
         case .unanalyzed:
             filesAnalyzed = .bool(false)
             verification = nil

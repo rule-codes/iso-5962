@@ -48,8 +48,10 @@ extension ISO.`5962`.Expression.Parser {
             guard let close = tokens.popFirst() else { throw .incomplete }
             guard close == ")" else { throw .unexpected(String(close)) }
             return expression
+
         case ")", "AND", "OR", "WITH":
             throw .unexpected(String(token))
+
         default:
             let simple = try ISO.`5962`.Expression.Simple(token)
             guard tokens.first == "WITH" else { return .simple(simple) }
