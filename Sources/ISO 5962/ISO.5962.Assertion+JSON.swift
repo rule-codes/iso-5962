@@ -1,5 +1,5 @@
 import ISO_5962_License_Expression
-import RFC_8259
+import IETF_RFC_8259
 
 extension ISO.`5962`.Assertion {
     init(

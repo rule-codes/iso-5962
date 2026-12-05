@@ -36,9 +36,9 @@ let package = Package(
             name: "ISO 5962",
             dependencies: [
                 .target(name: "ISO 5962 License Expression"),
-                .product(name: "RFC 8259", package: "ietf-rfc-8259"),
+                .product(name: "IETF RFC 8259", package: "ietf-rfc-8259"),
                 .product(name: "ISO 8601", package: "iso-8601"),
-                .product(name: "RFC 3986", package: "ietf-rfc-3986"),
+                .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "Binary", package: "binary"),
                 .product(name: "Byte", package: "byte"),
                 .product(name: "ECMA 427", package: "ecma-427"),
@@ -57,8 +57,8 @@ let package = Package(
             dependencies: [
                 .target(name: "ISO 5962"),
                 .target(name: "ISO 5962 License Expression"),
-                .product(name: "RFC 8259", package: "ietf-rfc-8259"),
-                .product(name: "RFC 3986", package: "ietf-rfc-3986"),
+                .product(name: "IETF RFC 8259", package: "ietf-rfc-8259"),
+                .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "Byte", package: "byte"),
             ],
             path: "Tests/ISO 5962 Tests"

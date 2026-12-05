@@ -26,10 +26,10 @@ let package = Package(
                 .product(name: "ISO 5962", package: "iso-5962"),
                 .product(name: "ISO 5962 License Expression", package: "iso-5962"),
                 .product(name: "JSON", package: "json"),
-                .product(name: "RFC 8259", package: "ietf-rfc-8259"),
+                .product(name: "IETF RFC 8259", package: "ietf-rfc-8259"),
                 .product(name: "ISO 8601", package: "iso-8601"),
                 .product(name: "ECMA 427", package: "ecma-427"),
-                .product(name: "RFC 3986", package: "ietf-rfc-3986"),
+                .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
             ],
             path: "ISO 5962 JSON Tests"
         )

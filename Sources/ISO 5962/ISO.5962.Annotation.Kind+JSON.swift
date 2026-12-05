@@ -1,5 +1,5 @@
 public import ISO_5962_License_Expression
-public import RFC_8259
+public import IETF_RFC_8259
 
 extension ISO.`5962`.Annotation.Kind {
     public init(json: IETF.RFC.`8259`.Value) throws(ISO.`5962`.Error) {

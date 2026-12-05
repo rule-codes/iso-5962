@@ -3,8 +3,8 @@ import ISO_5962
 import ISO_5962_License_Expression
 import ISO_8601
 import JSON
-import RFC_3986
-import RFC_8259
+import IETF_RFC_3986
+import IETF_RFC_8259
 import Testing
 
 enum `ISO.5962.Document Tests` {}

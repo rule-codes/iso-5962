@@ -1,8 +1,8 @@
 import Binary
 import Byte
 import ISO_5962_License_Expression
-import RFC_3986
-import RFC_8259
+import IETF_RFC_3986
+import IETF_RFC_8259
 
 extension ISO.`5962` {
     struct Members {

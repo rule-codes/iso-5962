@@ -1,5 +1,5 @@
 public import ISO_5962_License_Expression
-public import RFC_3986
+public import IETF_RFC_3986
 
 extension ISO.`5962`.Document {
     public struct Reference: Sendable, Hashable {
