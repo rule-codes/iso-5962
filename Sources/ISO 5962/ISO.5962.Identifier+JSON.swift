@@ -1,5 +1,5 @@
-public import ISO_5962_License_Expression
 public import IETF_RFC_8259
+public import ISO_5962_License_Expression
 
 extension ISO.`5962`.Identifier {
     static let prefix = "SPDXRef-"

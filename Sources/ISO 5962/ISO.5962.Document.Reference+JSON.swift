@@ -1,6 +1,6 @@
-public import ISO_5962_License_Expression
 import IETF_RFC_3986
 public import IETF_RFC_8259
+public import ISO_5962_License_Expression
 
 extension ISO.`5962`.Document.Reference {
     static let keys: Set<String> = ["externalDocumentId", "checksum", "spdxDocument"]
