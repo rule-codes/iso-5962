@@ -3,7 +3,7 @@ public import ISO_8601
 public import Version
 
 extension ISO.`5962` {
-    public struct Creation: Sendable, Hashable {
+    @frozen public struct Creation: Sendable, Hashable {
         public let created: ISO.`8601`.DateTime
         public let creators: [ISO.`5962`.Creator]
         public let licenseListVersion: Version.Tools?

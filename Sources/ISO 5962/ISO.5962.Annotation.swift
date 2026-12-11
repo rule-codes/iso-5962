@@ -2,7 +2,7 @@ public import ISO_5962_License_Expression
 public import ISO_8601
 
 extension ISO.`5962` {
-    public struct Annotation: Sendable, Hashable {
+    @frozen public struct Annotation: Sendable, Hashable {
         public let date: ISO.`8601`.DateTime
         public let kind: ISO.`5962`.Annotation.Kind
         public let annotator: ISO.`5962`.Creator

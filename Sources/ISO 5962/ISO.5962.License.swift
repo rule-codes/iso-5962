@@ -1,7 +1,7 @@
 public import ISO_5962_License_Expression
 
 extension ISO.`5962` {
-    public struct License: Sendable, Hashable {
+    @frozen public struct License: Sendable, Hashable {
         public let identifier: String
         public let text: String
         public let name: String?

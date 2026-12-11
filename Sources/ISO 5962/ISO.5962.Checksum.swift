@@ -2,7 +2,7 @@ public import Byte
 public import ISO_5962_License_Expression
 
 extension ISO.`5962` {
-    public struct Checksum: Sendable, Hashable {
+    @frozen public struct Checksum: Sendable, Hashable {
         public let algorithm: ISO.`5962`.Checksum.Algorithm
         public let value: [Byte]
 

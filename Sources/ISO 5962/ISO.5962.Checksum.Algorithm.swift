@@ -1,7 +1,7 @@
 public import ISO_5962_License_Expression
 
 extension ISO.`5962`.Checksum {
-    public enum Algorithm: String, Sendable, Hashable, CaseIterable {
+    @frozen public enum Algorithm: String, Sendable, Hashable, CaseIterable {
         case sha1 = "SHA1"
         case sha224 = "SHA224"
         case sha256 = "SHA256"

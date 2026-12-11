@@ -2,7 +2,7 @@ public import IETF_RFC_3986
 public import ISO_5962_License_Expression
 
 extension ISO.`5962`.Document {
-    public struct Reference: Sendable, Hashable {
+    @frozen public struct Reference: Sendable, Hashable {
         public let identifier: String
         public let document: IETF.RFC.`3986`.URI
         public let checksum: ISO.`5962`.Checksum

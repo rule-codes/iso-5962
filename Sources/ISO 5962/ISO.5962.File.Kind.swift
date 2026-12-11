@@ -1,7 +1,7 @@
 public import ISO_5962_License_Expression
 
 extension ISO.`5962`.File {
-    public enum Kind: String, Sendable, Hashable, CaseIterable {
+    @frozen public enum Kind: String, Sendable, Hashable, CaseIterable {
         case other = "OTHER"
         case documentation = "DOCUMENTATION"
         case image = "IMAGE"

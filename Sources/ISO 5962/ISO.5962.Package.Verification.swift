@@ -2,7 +2,7 @@ public import Byte
 public import ISO_5962_License_Expression
 
 extension ISO.`5962`.Package {
-    public struct Verification: Sendable, Hashable {
+    @frozen public struct Verification: Sendable, Hashable {
         public let value: [Byte]
         public let excluded: [String]
 

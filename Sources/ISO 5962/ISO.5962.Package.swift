@@ -2,7 +2,7 @@ public import IETF_RFC_3986
 public import ISO_5962_License_Expression
 
 extension ISO.`5962` {
-    public struct Package: Sendable, Hashable {
+    @frozen public struct Package: Sendable, Hashable {
         public let identifier: ISO.`5962`.Identifier
         public let name: String
         public let versionInfo: String?
