@@ -18,3 +18,15 @@ Use this package when you need to read or write a software bill of materials in 
 - In a license expression, `WITH` binds tighter than `AND`, and `AND` tighter than `OR`. Operators must be upper case. Writing an expression adds parentheses only where precedence needs them, so redundant ones are dropped.
 - The `+` for later versions follows the identifier with no space. An exception after `WITH` must be an idstring, and `WITH` may only follow a simple expression.
 - License identifiers are checked against the idstring grammar, not against the SPDX license list, and compare exactly, case included.
+
+## Notice
+
+One test file (`Tests/ISO 5962 JSON Tests/ISO.5962.Document.Test.Example.swift`) holds the SPDX 2.2 example document, word for word, from [spdx/spdx-spec](https://github.com/spdx/spdx-spec) v2.2.1 (`examples/SPDXJSONExample-v2.2.spdx.json`).
+
+Those parts are under the Creative Commons Attribution 3.0 Unported licence:
+
+```
+Copyright © 2010 - 2020 Linux Foundation and its Contributors.
+
+https://creativecommons.org/licenses/by/3.0/
+```
