@@ -34,8 +34,6 @@ extension ISO.`5962`.Creation {
     public init(
         created: ISO.`8601`.DateTime,
         creators: [ISO.`5962`.Creator],
-        // swift-linter:disable:next raw concept
-        // REASON: the deprecated forwarder of the String form; it parses the text into Version.Tools.
         licenseListVersion: String,
         comment: String? = nil
     ) throws(ISO.`5962`.Error) {
