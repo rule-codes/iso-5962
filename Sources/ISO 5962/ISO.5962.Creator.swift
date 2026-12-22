@@ -1,7 +1,7 @@
 public import ISO_5962_License_Expression
 
 extension ISO.`5962` {
-    @frozen public enum Creator: Sendable, Hashable {
+    @frozen public enum Creator: Hashable {
         case person(String)
         case organization(String)
         case tool(String)

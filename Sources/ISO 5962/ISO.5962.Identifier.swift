@@ -1,7 +1,7 @@
 public import ISO_5962_License_Expression
 
 extension ISO.`5962` {
-    @frozen public struct Identifier: Sendable, Hashable {
+    @frozen public struct Identifier: Hashable {
         public let document: String?
         public let element: String
 

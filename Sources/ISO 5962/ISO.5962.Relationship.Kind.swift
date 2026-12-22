@@ -1,7 +1,7 @@
 public import ISO_5962_License_Expression
 
 extension ISO.`5962`.Relationship {
-    @frozen public enum Kind: String, Sendable, Hashable, CaseIterable {
+    @frozen public enum Kind: String, Hashable, CaseIterable {
         case variantOf = "VARIANT_OF"
         case copyOf = "COPY_OF"
         case patchFor = "PATCH_FOR"
