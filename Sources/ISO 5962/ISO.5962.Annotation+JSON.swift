@@ -1,6 +1,6 @@
 public import IETF_RFC_8259
 public import ISO_5962_License_Expression
-import ISO_8601
+import ISO_8601_1
 
 extension ISO.`5962`.Annotation {
     static let keys: Set<String> = ["annotationDate", "comment", "annotator", "annotationType"]

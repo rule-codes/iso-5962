@@ -1,16 +1,16 @@
 public import ISO_5962_License_Expression
-public import ISO_8601
+public import ISO_8601_1
 public import Version
 
 extension ISO.`5962` {
     @frozen public struct Creation: Hashable {
-        public let created: ISO.`8601`.DateTime
+        public let created: ISO.`8601`.`1`.DateTime
         public let creators: [ISO.`5962`.Creator]
         public let licenseListVersion: Version.Tools?
         public let comment: String?
 
         public init(
-            created: ISO.`8601`.DateTime,
+            created: ISO.`8601`.`1`.DateTime,
             creators: [ISO.`5962`.Creator],
             licenseListVersion: Version.Tools? = nil,
             comment: String? = nil

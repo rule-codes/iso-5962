@@ -1,7 +1,7 @@
 import ECMA_427
 import ISO_5962
 import ISO_5962_License_Expression
-import ISO_8601
+import ISO_8601_1
 import JSON
 import IETF_RFC_3986
 import IETF_RFC_8259
@@ -48,7 +48,7 @@ extension `ISO.5962.Document Tests`.Test.Integration {
     @Test
     func `the example's document information is read`() throws {
         let document = try `ISO.5962.Document Tests`.Test.example()
-        let created = try ISO.`8601`.DateTime("2010-01-29T18:30:22Z")
+        let created = try ISO.`8601`.`1`.DateTime("2010-01-29T18:30:22Z")
         #expect(document.name == "SPDX-Tools-v2.0")
         #expect(document.namespace.value == "http://spdx.org/spdxdocs/spdx-example-444504E0-4F89-41D3-9A0C-0305E82C3301")
         #expect(document.creationInfo.created == created)

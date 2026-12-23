@@ -18,7 +18,7 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/rule-codes/iso", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-8259", branch: "main"),
-        .package(url: "https://github.com/rule-codes/iso-8601", branch: "main"),
+        .package(url: "https://github.com/rule-codes/iso-8601-1", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-3986", branch: "main"),
         .package(url: "https://github.com/rule-codes/binary", branch: "main", traits: ["Base"]),
         .package(url: "https://github.com/rule-codes/byte", branch: "main"),
@@ -37,7 +37,7 @@ let package = Package(
             dependencies: [
                 .target(name: "ISO 5962 License Expression"),
                 .product(name: "IETF RFC 8259", package: "ietf-rfc-8259"),
-                .product(name: "ISO 8601", package: "iso-8601"),
+                .product(name: "ISO 8601-1", package: "iso-8601-1"),
                 .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "Binary", package: "binary"),
                 .product(name: "Byte", package: "byte"),

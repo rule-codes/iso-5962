@@ -1,6 +1,6 @@
 public import IETF_RFC_8259
 public import ISO_5962_License_Expression
-import ISO_8601
+import ISO_8601_1
 import Version
 
 extension ISO.`5962`.Creation {
@@ -17,11 +17,11 @@ extension ISO.`5962`.Creation {
         )
     }
 
-    static func time(_ json: IETF.RFC.`8259`.Value) throws(ISO.`5962`.Error) -> ISO.`8601`.DateTime {
+    static func time(_ json: IETF.RFC.`8259`.Value) throws(ISO.`5962`.Error) -> ISO.`8601`.`1`.DateTime {
         guard let text = json.string else { throw .malformed }
-        let time: ISO.`8601`.DateTime
-        do throws(ISO.`8601`.DateTime.Parser.Error) {
-            time = try ISO.`8601`.DateTime(text)
+        let time: ISO.`8601`.`1`.DateTime
+        do throws(ISO.`8601`.`1`.DateTime.Parser.Error) {
+            time = try ISO.`8601`.`1`.DateTime(text)
         } catch {
             throw .malformed
         }
