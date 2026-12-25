@@ -3,7 +3,7 @@ public import ISO_5962_License_Expression
 extension ISO.`5962` {
     @frozen public struct File: Sendable, Hashable {
         public let identifier: ISO.`5962`.Identifier
-        public let name: String
+        public let name: ISO.`5962`.File.Name
         public let types: [ISO.`5962`.File.Kind]
         public let checksums: [ISO.`5962`.Checksum]
         public let licenseConcluded: ISO.`5962`.Assertion<ISO.`5962`.Expression>
@@ -18,7 +18,7 @@ extension ISO.`5962` {
 
         public init(
             identifier: ISO.`5962`.Identifier,
-            name: String,
+            name: ISO.`5962`.File.Name,
             types: [ISO.`5962`.File.Kind] = [],
             checksums: [ISO.`5962`.Checksum],
             licenseConcluded: ISO.`5962`.Assertion<ISO.`5962`.Expression>,

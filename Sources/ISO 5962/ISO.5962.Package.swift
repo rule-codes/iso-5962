@@ -8,9 +8,7 @@ extension ISO.`5962` {
         public let identifier: ISO.`5962`.Identifier
         public let name: String
         @Default(nil) public let versionInfo: String?
-        // swift-linter:disable:next raw concept
-        // REASON: SPDX's packageFileName, the package's file name or a relative directory path as the document's author wrote it, not a path on this file system; looked at Path and Path.Component, which hold this platform's names and aren't among this package's dependencies.
-        @Default(nil) public let fileName: String?
+        @Default(nil) public let fileName: ISO.`5962`.File.Name?
         @Default(nil) public let supplier: ISO.`5962`.Assertion<ISO.`5962`.Creator>?
         @Default(nil) public let originator: ISO.`5962`.Assertion<ISO.`5962`.Creator>?
         public let downloadLocation: ISO.`5962`.Assertion<IETF.RFC.`3986`.URI>

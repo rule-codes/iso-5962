@@ -20,7 +20,7 @@ extension ISO.`5962`.File {
         }
         try self.init(
             identifier: identifier,
-            name: name,
+            name: ISO.`5962`.File.Name(name),
             types: try members.values("fileTypes", Kind.init(json:)),
             checksums: try members.values("checksums", ISO.`5962`.Checksum.init(json:)),
             licenseConcluded: licenseConcluded,
@@ -38,7 +38,7 @@ extension ISO.`5962`.File {
     public var json: IETF.RFC.`8259`.Value {
         ISO.`5962`.Members.object([
             ("SPDXID", identifier.json),
-            ("fileName", .string(name)),
+            ("fileName", .string(name.text)),
             ("fileTypes", ISO.`5962`.Members.array(types.map(\.json))),
             ("checksums", ISO.`5962`.Members.array(checksums.map(\.json))),
             ("licenseConcluded", ISO.`5962`.Members.asserted(licenseConcluded)),

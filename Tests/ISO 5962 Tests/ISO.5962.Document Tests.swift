@@ -239,6 +239,28 @@ extension `ISO.5962.Document Tests`.Test.`Edge Case` {
     }
 
     @Test
+    func `a file and a package keep their file names as written`() throws {
+        let checksum: IETF.RFC.`8259`.Value = ["algorithm": "SHA1", "checksumValue": "d6a770ba38583ed4bb4525bd96e50461655d2758"]
+        let file = try ISO.`5962`.File(
+            json: [
+                "SPDXID": "SPDXRef-File", "fileName": "./a.swift", "licenseConcluded": "NOASSERTION", "copyrightText": "NONE",
+                "checksums": [checksum], "licenseInfoInFiles": ["NOASSERTION"],
+            ]
+        )
+        #expect(file.name == ISO.`5962`.File.Name("./a.swift"))
+        #expect(try ISO.`5962`.File(json: file.json) == file)
+        let package = try ISO.`5962`.Package(
+            json: [
+                "SPDXID": "SPDXRef-Package", "name": "a", "packageFileName": "./a.tar.gz", "downloadLocation": "NOASSERTION",
+                "licenseConcluded": "NOASSERTION", "licenseDeclared": "NOASSERTION", "copyrightText": "NONE",
+                "filesAnalyzed": false,
+            ]
+        )
+        #expect(package.fileName == ISO.`5962`.File.Name("./a.tar.gz"))
+        #expect(try ISO.`5962`.Package(json: package.json) == package)
+    }
+
+    @Test
     func `an unknown relationship type is refused`() {
         #expect(throws: ISO.`5962`.Error.invalid("relationshipType")) {
             try ISO.`5962`.Relationship(
